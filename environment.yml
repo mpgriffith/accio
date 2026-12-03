@@ -19,8 +19,7 @@ dependencies:
   - skani
   - ncbi-amrfinderplus
   - pling
+  - plasnet
   - genomad
   - pip
-  - pip:
-      - plasnet
 
